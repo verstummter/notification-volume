@@ -1,2 +1,3 @@
-node_modules/
-phoenix.d.ts
+target/
+.cargo/
+Cargo.lock
